@@ -1,0 +1,157 @@
+.file-upload-container {
+  width: 100%;
+}
+
+.file-upload-button {
+  width: 100%;
+  border: 1px solid #667eea;
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  background-color: #ffffff;
+  color: #667eea;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.file-upload-button:hover {
+  background-color: #667eea;
+  color: #ffffff;
+}
+
+.file-upload-button.drag-active {
+  background-color: #667eea;
+  color: #ffffff;
+  border-color: #5568d3;
+}
+
+.upload-icon-button {
+  font-size: 0.9rem;
+}
+
+.upload-text-button {
+  font-size: 0.85rem;
+}
+
+.file-upload-area {
+  display: none;
+}
+
+.upload-icon,
+.upload-text,
+.upload-hint {
+  display: none;
+}
+
+.file-preview-compact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0.75rem;
+  background-color: #f9f9f9;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+  gap: 0.5rem;
+}
+
+.file-info-compact {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.file-info-compact svg {
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.file-name-compact {
+  font-size: 0.8rem;
+  color: #333;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+}
+
+.remove-file-button-compact {
+  background-color: #d32f2f;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  flex-shrink: 0;
+  font-size: 0.75rem;
+}
+
+.remove-file-button-compact:hover {
+  background-color: #f44336;
+}
+
+.file-preview {
+  display: none;
+}
+
+.file-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.file-info svg {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.file-name {
+  font-size: 0.85rem;
+  color: #333;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+}
+
+.file-size {
+  font-size: 0.75rem;
+  color: #666;
+  flex-shrink: 0;
+}
+
+.remove-file-button {
+  background-color: #d32f2f;
+  color: #ffffff;
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  flex-shrink: 0;
+  margin-left: 0.5rem;
+}
+
+.remove-file-button:hover {
+  background-color: #f44336;
+}
+

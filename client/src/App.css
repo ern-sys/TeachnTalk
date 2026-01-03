@@ -1,0 +1,59 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+.app-header {
+  padding: 0.5rem 1rem;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  min-height: 50px;
+  height: auto;
+}
+
+.file-upload-section {
+  max-width: 250px;
+  flex: 0 0 auto;
+  min-width: 200px;
+}
+
+.room-info h2 {
+  font-size: 0.95rem;
+  margin-bottom: 0.15rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.participant-count {
+  font-size: 0.75rem;
+  color: #666;
+}
+
+.app-content {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  background-color: #f0f0f0;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .app-header {
+    padding: 0.75rem 1rem;
+  }
+  
+  .room-info h2 {
+    font-size: 1rem;
+  }
+}
+
